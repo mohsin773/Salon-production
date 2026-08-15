@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SalonPro — Overview</title>
+<style>
+:root{--p:#7c5cff;--p2:#b18bff;--ink:#1c2030;--mut:#6b7189;--bg:#f5f6fa;--card:#fff;--bd:#e8eaf2}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.wrap{max-width:960px;margin:0 auto;padding:28px 20px 60px}
+.hero{background:linear-gradient(135deg,#7c5cff,#b18bff);color:#fff;border-radius:22px;padding:44px 40px;text-align:center;box-shadow:0 20px 50px rgba(124,92,255,.35)}
+.hero .logo{font-size:52px}
+.hero h1{font-size:38px;margin:8px 0 4px;letter-spacing:-.02em}
+.hero p{font-size:17px;opacity:.95;max-width:620px;margin:6px auto 0}
+.tags{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+.tag{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:7px 15px;border-radius:30px;font-weight:600;font-size:14px}
+.sec-title{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:var(--mut);font-weight:800;margin:38px 0 16px;text-align:center}
+.grid{display:grid;gap:16px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:22px;box-shadow:0 8px 24px rgba(20,20,50,.05)}
+.card .ic{width:46px;height:46px;border-radius:12px;background:#efeaff;display:flex;align-items:center;justify-content:center;font-size:23px;margin-bottom:12px}
+.card h3{font-size:16px;margin-bottom:5px}
+.card p{color:var(--mut);font-size:14px}
+.region{display:flex;gap:16px}
+.region .card{flex:1;text-align:center}
+.region .flag{font-size:40px}
+.region ul{list-style:none;text-align:start;margin-top:12px;font-size:14px}
+.region li{padding:5px 0;border-bottom:1px dashed var(--bd);color:var(--mut)}
+.region li b{color:var(--ink)}
+.steps{counter-reset:s;display:grid;gap:12px}
+.step{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 20px}
+.step::before{counter-increment:s;content:counter(s);width:34px;height:34px;flex-shrink:0;background:var(--p);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800}
+.step b{font-size:15px}
+.step span{color:var(--mut);font-size:14px}
+.cta{background:var(--ink);color:#fff;border-radius:18px;padding:30px;text-align:center;margin-top:38px}
+.cta h2{font-size:24px;margin-bottom:8px}
+.cta p{opacity:.8}
+.pill{display:inline-block;background:var(--p);color:#fff;padding:12px 26px;border-radius:30px;font-weight:700;margin-top:16px}
+.foot{text-align:center;color:var(--mut);font-size:13px;margin-top:28px}
+@media(max-width:720px){.g3,.g2{grid-template-columns:1fr}.region{flex-direction:column}.hero h1{font-size:30px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <div class="logo">💇</div>
+    <h1>SalonPro</h1>
+    <p>The simple, complete salon & spa management app — built for salons in the <b>US &amp; UAE</b>. No installation, no monthly fees, ready in seconds.</p>
+    <div class="tags">
+      <span class="tag">✅ Standalone — one file</span>
+      <span class="tag">🌐 Works offline</span>
+      <span class="tag">🇺🇸 🇦🇪 US &amp; UAE ready</span>
+      <span class="tag">🗣️ English &amp; العربية</span>
+    </div>
+  </div>
+
+  <div class="sec-title">Everything a salon needs — nothing it doesn't</div>
+  <div class="grid g3">
+    <div class="card"><div class="ic">📅</div><h3>Appointments</h3><p>Book, reschedule and track every visit. Turn a finished appointment into a paid sale in one click.</p></div>
+    <div class="card"><div class="ic">👤</div><h3>Client CRM</h3><p>Profiles, notes, visit history, total spend and last visit — know every regular.</p></div>
+    <div class="card"><div class="ic">💳</div><h3>Billing &amp; POS</h3><p>Ring up services + products, apply discounts, auto-calc tax/VAT, print or email the receipt.</p></div>
+    <div class="card"><div class="ic">✂️</div><h3>Services &amp; Team</h3><p>Price list by category, staff roles, commissions and per-stylist revenue.</p></div>
+    <div class="card"><div class="ic">📦</div><h3>Inventory</h3><p>Retail products with stock levels and low-stock alerts that update automatically on each sale.</p></div>
+    <div class="card"><div class="ic">📈</div><h3>Reports</h3><p>Daily revenue, tax collected, average ticket, top services and team performance at a glance.</p></div>
+  </div>
+
+  <div class="sec-title">Made for both markets</div>
+  <div class="region">
+    <div class="card"><div class="flag">🇺🇸</div><h3>United States</h3>
+      <ul><li><b>USD</b> currency</li><li><b>Sales tax</b> auto-applied</li><li>Familiar English UI</li><li>Demo: <b>Luxe Hair Studio</b></li></ul></div>
+    <div class="card"><div class="flag">🇦🇪</div><h3>United Arab Emirates</h3>
+      <ul><li><b>AED</b> currency</li><li><b>5% VAT</b> auto-applied</li><li><b>Arabic + RTL</b> layout built in</li><li>Demo: <b>Royal Beauty Lounge</b></li></ul></div>
+  </div>
+
+  <div class="sec-title">Up and running in 3 steps</div>
+  <div class="steps">
+    <div class="step"><div><b>Open the file</b><br><span>Double-click SalonPro.html — it opens in any browser. Nothing to install.</span></div></div>
+    <div class="step"><div><b>Pick your region or a demo</b><br><span>US, UAE, or a spa — or start blank and enter your own salon in Settings.</span></div></div>
+    <div class="step"><div><b>Start booking &amp; billing</b><br><span>Add clients, take appointments, ring up sales. Your data stays private on your device.</span></div></div>
+  </div>
+
+  <div class="cta">
+    <h2>Simple to start. Ready to grow.</h2>
+    <p>Fully customizable — logo, currency, tax, language and theme — with room to add online booking, reminders and multi-location later.</p>
+    <div class="pill">Open SalonPro.html to try it now →</div>
+  </div>
+
+  <div class="foot">SalonPro v1.0 • A standalone product • Data stored privately on the device</div>
+</div>
+</body>
+</html>
